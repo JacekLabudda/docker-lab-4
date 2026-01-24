@@ -39,7 +39,7 @@ Backend to prosta aplikacja Flask:
 Backend łączy się z bazą przy użyciu zmiennych środowiskowych:
 - `MYSQL_HOST` – nazwa kontenera z bazą (`db`)
 - `MYSQL_USER` – użytkownik bazy
-- `MYSQL_PASSWORD` – hasło użytkownika
+- `MYSQL_PASSWORD` – hasło użytkownika bazy **(docelowo hasło powinno być sekretem)**
 - `MYSQL_DATABASE` – nazwa bazy
 
 ## Jak uruchomić
@@ -103,5 +103,6 @@ Backend łączy się z bazą przy użyciu zmiennych środowiskowych:
 
 ## Uwagi
 - Zmienna `MYSQL_HOST` w backendzie powinna wskazywać nazwę kontenera bazy (`db`)
+- Zmienna `MYSQL_PASSWORD` dla bezpieczeństwa powinna być sekretem. Więcej na ten temat w [module 6 - "Bezpieczeństwo kontenerów"](https://github.com/JacekLabudda/docker-lab-6).
 - Sieć `app-network` umożliwia kontenerom komunikację między sobą
 - Możesz eksperymentować z różnymi portami i zmiennymi środowiskowymi
